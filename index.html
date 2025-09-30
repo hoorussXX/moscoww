@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Москва — Вековая История и Современный Пульс</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"><a href="#hero" class="nav-link">Moscow <span class="accent-mark">★</span></a></h1>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#about" class="nav-link">Обзор</a></li>
+                    <li><a href="#history" class="nav-link">История</a></li>
+                    <li><a href="#culture" class="nav-link">Культура</a></li>
+                    <li><a href="#gastronomy" class="nav-link">Еда</a></li>
+                    <li><a href="#parks" class="nav-link">Парки</a></li> <li><a href="#attractions" class="nav-link">Топ-10</a></li>
+                    <li><a href="#gallery" class="nav-link">Фото</a></li>
+                    <li><a href="#contact" class="nav-link button-link">Контакт</a></li>
+                </ul>
+            </nav>
+            <button class="burger-menu" id="burger-menu" aria-label="Открыть меню">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h2 class="animate-on-scroll fade-in-up">Москва — Город-Легенда</h2>
+                <p class="animate-on-scroll fade-in-up delay-1">Сердце России, где бьётся её история и будущее.</p>
+                <a href="#about" class="btn btn-hero animate-on-scroll fade-in-up delay-2">Начать путешествие <i class="fas fa-chevron-down"></i></a>
+            </div>
+            <div class="overlay"></div>
+            <div class="image-slot hero-image">
+                <img src="nig.jpg" alt="Вид на Москву с высоты птичьего полета" loading="eager">
+            </div>
+        </section>
+
+        <section id="about" class="content-section about-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Обзор Города</h3>
+                
+                <div class="fact-block animate-on-scroll zoom-in delay-1">
+                    <i class="fas fa-quote-left quote-icon"></i>
+                    <p class="quote-text">Москва не сразу строилась, но тот, кто её увидит, запомнит навсегда.</p>
+                    <span class="quote-source">— Народная мудрость</span>
+                </div>
+
+                <div class="about-card animate-on-scroll fade-in-left">
+                    <figure class="image-slot about-image">
+                        <img src="vaxx.jpg" alt="Московский Кремль">
+                        <figcaption>Кремль — сердце российской государственности.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Главный мегаполис и его транспорт</h3>
+                        <p>Москва — один из крупнейших городов мира, с населением более 12,6 млн человек. Этот город является политическим, экономическим, культурным и научным центром России. Его динамичный ритм жизни и величественная архитектура привлекают миллионы туристов со всего света. </p>
+                        <p class="new-text">Особое место в жизни города занимает **Московский метрополитен**. Известный как "подземные дворцы", он не просто транспортная система, но и художественное достояние, где каждая станция украшена уникальными мозаиками, статуями и архитектурными деталями, отражающими разные эпохи истории страны.</p>
+                    </div>
+                </div>
+                <div class="about-card reverse animate-on-scroll fade-in-right delay-1">
+                    <figure class="image-slot about-image">
+                        <img src="Moscow-City_(36211143494).jpg" alt="Московский Сити">
+                        <figcaption>«Москва-Сити» — отражение современного бизнес-ритма.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Город контрастов и великих рек</h3>
+                        <p>Москва уникальна своим сочетанием древних церквей и ультрасовременных небоскребов. Исторический центр с его узкими улочками и Кремлем соседствует с футуристическим районом «Москва-Сити», что создаёт неповторимый архитектурный ландшафт.</p>
+                        <p class="new-text">Город стоит на **реке Москве**, которая играет ключевую роль в его планировке и истории. Набережные Москвы — излюбленное место для прогулок и речных круизов, предлагающих уникальные виды на Кремль, Новодевичий монастырь и другие исторические объекты, подчеркивая гармонию природы и монументальной застройки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="history" class="content-section history-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Вехи Истории</h3>
+                <div class="timeline animate-on-scroll fade-in-up">
+                    <div class="timeline-item left animate-on-scroll fade-in-left">
+                        <div class="timeline-content">
+                            <h4><i class="fas fa-scroll"></i> Основание (1147)</h4>
+                            <p>Первое упоминание о Москве в летописях, связанное с именем князя **Юрия Долгорукого**. Москва начиналась как небольшой форпост на торговых путях.</p>
+                            <span class="timeline-date">1147 г.</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item right animate-on-scroll fade-in-right delay-1">
+                        <div class="timeline-content">
+                            <h4><i class="fas fa-chess-rook"></i> Центр Руси (XV-XVII вв.)</h4>
+                            <p>Москва становится столицей Русского государства после освобождения от ордынского владычества. В этот период формируется облик **Кремля** и строятся первые каменные соборы.</p>
+                            <span class="timeline-date">XV-XVII вв.</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item left animate-on-scroll fade-in-left delay-2">
+                        <div class="timeline-content">
+                            <h4><i class="fas fa-fire-alt"></i> Война 1812 года</h4>
+                            <p>Во время нашествия **Наполеона** город был практически полностью сожжен. Однако, покинутый, но не сломленный, он стал символом непоколебимого русского духа и быстро возродился.</p>
+                            <span class="timeline-date">1812 г.</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item right animate-on-scroll fade-in-right delay-3">
+                        <div class="timeline-content">
+                            <h4><i class="fas fa-star"></i> Столица СССР (с 1918)</h4>
+                            <p>Москва вновь становится столицей и превращается в огромный мегаполис, центр индустриализации и строительства грандиозных объектов, включая знаменитые "Сталинские высотки".</p>
+                            <span class="timeline-date">XX век</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="culture" class="content-section culture-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Культура и Знания</h3>
+                <div class="about-card animate-on-scroll fade-in-left">
+                    <figure class="image-slot about-image">
+                        <img src="msu.jpg" alt="Главное здание МГУ"> 
+                        <figcaption>МГУ — центр российской науки и образования.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Главный научный центр</h3>
+                        <p>Москва — не только политическое, но и ключевое образовательное сердце страны. Здесь находится легендарный **Московский государственный университет имени М.В. Ломоносова (МГУ)**, один из старейших и крупнейших классических университетов России. Его величественное главное здание на Воробьёвых горах является одной из семи знаменитых сталинских высоток и символом советской архитектуры.</p>
+                    </div>
+                </div>
+                <div class="about-card reverse animate-on-scroll fade-in-right delay-1">
+                    <figure class="image-slot about-image">
+                        <img src="bolshoi-exterior.jpg" alt="Большой театр ночью">
+                        <figcaption>Большой театр в лучах ночной подсветки.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Театральная столица мира</h3>
+                        <p>Город по праву носит звание одной из театральных столиц мира. Более 150 театров предлагают жанры от классической драмы до авангарда. Непревзойденной жемчужиной является **Большой театр**, символ русского балета и оперы. Его репертуар и история веками привлекают ценителей искусства со всех континентов.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="gastronomy" class="content-section gastronomy-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Гастрономическое Путешествие</h3>
+                <div class="about-card animate-on-scroll fade-in-left">
+                    <figure class="image-slot about-image">
+                        <img src="blini.jpg" alt="Русские блины с начинкой"> 
+                        <figcaption>Традиционные блины с красной икрой.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>От классики до высокой кухни</h3>
+                        <p>Москва предлагает невероятное разнообразие кулинарных впечатлений. От традиционных русских блюд, таких как **борщ, пельмени и блины** с икрой, до ресторанов высокой кухни, отмеченных мировыми гидами. Гастрономическая карта города постоянно развивается, сочетая вековые рецепты с современными трендами.</p>
+                    </div>
+                </div>
+                <div class="about-card reverse animate-on-scroll fade-in-right delay-1">
+                    <figure class="image-slot about-image">
+                        <img src="danilovsky-market.jpg" alt="Даниловский рынок">
+                        <figcaption>Даниловский рынок — центр гастрономической жизни.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Рынки: Сердце вкуса</h3>
+                        <p>Чтобы ощутить настоящий московский дух, стоит посетить один из городских рынков. **Даниловский рынок**, например, стал не просто местом для покупки свежих фермерских продуктов, но и модным фудкортом, где можно попробовать кухни народов мира, от грузинских хинкали до вьетнамского фо бо, прямо у прилавков с овощами и фруктами.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="parks" class="content-section parks-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Зеленые Пространства Москвы</h3>
+                <div class="about-card animate-on-scroll fade-in-left">
+                    <figure class="image-slot about-image">
+                        <img src="gorky-park-main.jpg" alt="Центральный вход в Парк Горького"> 
+                        <figcaption>Монументальный вход в Парк Горького.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Парк Горького: Зона отдыха и культуры</h3>
+                        <p>**Центральный парк культуры и отдыха имени Горького** — это символ возрождения московских общественных пространств. От спортивных площадок и летних кинотеатров до современного музея "Гараж" и набережной, где можно взять напрокат велосипед или лодку. Зимой парк превращается в один из крупнейших катков в Европе.</p>
+                    </div>
+                </div>
+                <div class="about-card reverse animate-on-scroll fade-in-right delay-1">
+                    <figure class="image-slot about-image">
+                        <img src="zaryadye-bridge.jpg" alt="Парящий мост в Зарядье">
+                        <figcaption>Парящий мост над Москвой-рекой.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>"Зарядье" — Природа у Кремля</h3>
+                        <p>В непосредственной близости от Кремля появился уникальный архитектурный объект — **парк "Зарядье"**. Созданный на месте бывшей гостиницы "Россия", парк представляет собой ландшафтный эксперимент, объединяющий природные зоны России. Его главной изюминкой является **Парящий мост** — смотровая площадка над Москвой-рекой.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="modern" class="content-section modern-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Современный Пульс</h3>
+                <div class="about-card animate-on-scroll fade-in-left">
+                    <figure class="image-slot about-image">
+                        <img src="moscow-city-night.jpg" alt="Московский Сити ночью"> 
+                        <figcaption>Огни Москва-Сити ночью.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>Деловой центр "Москва-Сити"</h3>
+                        <p>Небоскребы «Москва-Сити» стали визитной карточкой столицы XXI века. Этот деловой район с его футуристическими башнями, включая "Башню Федерация" и "Око", символизирует экономическую мощь и стремительное развитие России. Днем это центр бизнеса, а ночью — ослепительный ансамбль света и стекла.</p>
+                    </div>
+                </div>
+                <div class="about-card reverse animate-on-scroll fade-in-right delay-1">
+                    <figure class="image-slot about-image">
+                        <img src="seven-sisters-main.jpg" alt="Одна из Сталинских высоток">
+                        <figcaption>Монументальность сталинского ампира.</figcaption>
+                    </figure>
+                    <div class="card-content">
+                        <h3>"Семь сестер": Сталинские высотки</h3>
+                        <p>Визуальный мост между прошлым и настоящим — это знаменитые **"Семь сестер"** или Сталинские высотки. Эти монументальные небоскребы в стиле сталинского ампира, построенные в 1950-х, до сих пор доминируют над городским ландшафтом, являясь ярким примером послевоенной советской архитектурной мощи.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="attractions" class="content-section attractions-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Топ-6 Достопримечательностей</h3>
+                <div class="attractions-grid">
+                    <div class="attraction-card animate-on-scroll fade-in-up">
+                        <div class="image-slot card-image">
+                            <img src="red-square.jpg" alt="Красная площадь">
+                        </div>
+                        <div class="card-body">
+                            <h4><i class="fas fa-landmark"></i> 01. Красная площадь</h4>
+                            <p>Сердце Москвы и всей России. Место, где сосредоточены главные символы страны: Кремль, Собор Василия Блаженного и ГУМ.</p>
+                        </div>
+                    </div>
+                    <div class="attraction-card animate-on-scroll fade-in-up delay-1">
+                        <div class="image-slot card-image">
+                            <img src="st-basil.jpg" alt="Собор Василия Блаженного">
+                        </div>
+                        <div class="card-body">
+                            <h4><i class="fas fa-church"></i> 02. Собор Василия Блаженного</h4>
+                            <p>Шедевр древнерусского зодчества, поражающий своим великолепием и многоцветием куполов. Построен в XVI веке.</p>
+                        </div>
+                    </div>
+                    <div class="attraction-card animate-on-scroll fade-in-up delay-2">
+                        <div class="image-slot card-image">
+                            <img src="tretyakov.jpg" alt="Третьяковская галерея">
+                        </div>
+                        <div class="card-body">
+                            <h4><i class="fas fa-paint-brush"></i> 03. Третьяковская галерея</h4>
+                            <p>Один из самых значимых музеев русского искусства, где собраны шедевры от иконописи до работ художников XX века.</p>
+                        </div>
+                    </div>
+                    <div class="attraction-card animate-on-scroll fade-in-up">
+                        <div class="image-slot card-image">
+                            <img src="izmailovo.jpg" alt="Кремль в Измайлово">
+                        </div>
+                        <div class="card-body">
+                            <h4><i class="fas fa-gavel"></i> 04. Измайловский Кремль</h4>
+                            <p>Уникальный архитектурный комплекс, стилизованный под русское зодчество XVII века. Здесь находится знаменитый блошиный рынок и музеи.</p>
+                        </div>
+                    </div>
+                    <div class="attraction-card animate-on-scroll fade-in-up delay-1">
+                        <div class="image-slot card-image">
+                            <img src="seven-sisters-card.jpg" alt="Гостиница Украина - Одна из Семи сестер">
+                        </div>
+                        <div class="card-body">
+                            <h4><i class="fas fa-building"></i> 05. "Семь сестер"</h4>
+                            <p>Монументальные сталинские небоскребы, построенные после войны. Архитектурный символ Москвы 50-х годов.</p>
+                        </div>
+                    </div>
+                    <div class="attraction-card animate-on-scroll fade-in-up delay-2">
+                        <div class="image-slot card-image">
+                            <img src="vdnh.jpg" alt="ВДНХ">
+                        </div>
+                        <div class="card-body">
+                            <h4><i class="fas fa-fountain"></i> 06. ВДНХ</h4>
+                            <p>Выставка достижений народного хозяйства. Грандиозный комплекс с фонтанами, павильонами и парком развлечений.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section contact-section">
+            <div class="container">
+                <h3 class="section-title animate-on-scroll fade-in-down">Свяжитесь с нами</h3>
+                <p class="animate-on-scroll fade-in-up">Задайте вопрос или поделитесь впечатлениями о Москве.</p>
+                <form id="contact-form" class="contact-form animate-on-scroll fade-in-up">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Ваше имя:</label>
+                        <input type="text" id="name" name="name" required placeholder="Иван Иванов">
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject"><i class="fas fa-tag"></i> Тема:</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Вопрос о туризме">
+                    </div>
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-comment"></i> Сообщение:</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Напишите здесь ваше сообщение..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit"><i class="fas fa-paper-plane"></i> Отправить</button>
+                    <p id="form-status" aria-live="polite" class="status-message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <a href="#contact" class="floating-btn" aria-label="Быстрый контакт">
+        <i class="fas fa-comment-dots"></i>
+    </a>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-info">
+                    <h4 class="footer-logo">Москва</h4>
+                    <p>Сайт-путеводитель по истории, культуре и современности столицы России.</p>
+                </div>
+                <div class="footer-col footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#about">Обзор</a></li>
+                        <li><a href="#history">История</a></li>
+                        <li><a href="#attractions">Топ-10</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-social">
+                    <h4>Следите за нами</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="VKontakte"><i class="fab fa-vk"></i></a>
+                    </div>
+                    <p class="contact-info"><i class="fas fa-envelope"></i> info@moscow.ru</p>
+                </div>
+            </div>
+            <div class="copyright-bar">
+                <p class="copyright">&copy; 2025 Сайт о Москве. Все права защищены. | Дизайн и разработка</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
